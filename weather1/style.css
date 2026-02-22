@@ -1,9 +1,4 @@
-/*
-* Prefixed by https://autoprefixer.github.io
-* PostCSS: v8.4.14,
-* Autoprefixer: v10.4.7
-* Browsers: last 4 version
-*/
+
 
 * {
   margin: 0;
@@ -153,6 +148,7 @@ header {
 }
 header:hover {
   scale: 1.05;
+  
   -webkit-animation-play-state: running;
           animation-play-state: running;
   border-width: 2px;
